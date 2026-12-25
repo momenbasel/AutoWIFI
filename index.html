@@ -24,7 +24,7 @@
   <meta name="twitter:image" content="https://raw.githubusercontent.com/momenbasel/AutoWIFI/main/docs/social-preview.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/momenbasel/AutoWIFI/main/docs/logo.png">
+  <link rel="icon" type="image/png" href="logo.png">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -534,6 +534,9 @@
     .hero h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
     .hero h1 .gradient { background: none; color: var(--accent); -webkit-text-fill-color: currentColor; }
     .hero p { margin: 0 0 2rem; max-width: 560px; }
+    .safety-note { border-inline-start: 3px solid var(--yellow); padding: 8px 14px; margin: 0 0 24px; max-width: 560px; background: var(--bg-card); border-radius: 0 6px 6px 0; }
+    .safety-note summary { font-weight: 600; cursor: pointer; color: var(--text); }
+    .hero .safety-note p { font-size: .96rem; margin: .55rem 0; color: var(--text-dim); }
     .hero .hero-actions { justify-content: flex-start; }
     .hero-art { width: 180px; height: 180px; object-fit: contain; border-radius: 32px; }
     .hero-badge { margin-bottom: 1.25rem; }
@@ -591,7 +594,7 @@
   <nav aria-label="Main navigation">
     <div class="nav-inner">
       <a href="#" class="nav-logo">
-        <img src="https://raw.githubusercontent.com/momenbasel/AutoWIFI/main/docs/logo.png" alt="AutoWIFI">
+        <img src="logo.png" alt="">
         AutoWIFI
       </a>
       <button class="menu-toggle" hidden type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
@@ -623,6 +626,11 @@
       <p class="animate d2">
         Scan networks, capture handshakes, and audit wireless security with one Linux toolkit.
       </p>
+      <details class="safety-note">
+        <summary>Use only with explicit network owner permission</summary>
+        <p>Wireless testing can interrupt service for nearby users and expose private information. Stop if the scope is unclear or another network could be affected.</p>
+        <p>Keep captured data private. Never publish passwords, device identifiers or unredacted capture files in a public issue.</p>
+      </details>
       <div class="hero-actions animate d3">
         <a href="https://pypi.org/project/autowifi/" class="btn btn-primary">
           <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0a8 8 0 100 16A8 8 0 008 0zm3.5 9l-4 3a.5.5 0 01-.8-.4V4.4a.5.5 0 01.8-.4l4 3a.5.5 0 010 .8z"/></svg>
@@ -640,7 +648,7 @@
       </button>
       <div class="copy-status" role="status" aria-live="polite"></div>
     </div>
-    <img class="hero-art" src="https://raw.githubusercontent.com/momenbasel/AutoWIFI/main/docs/logo.png" alt="" width="180" height="180">
+    <img class="hero-art" src="logo.png" alt="" width="180" height="180">
   </section>
 
   <section id="install" class="quick-start">
